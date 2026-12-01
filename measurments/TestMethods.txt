@@ -1,0 +1,96 @@
+1. Turn off all background processes and leave the computer for about 10 minutes. Identify all ip-addresses that isn't the
+computer's. 
+
+2. When doing wireshark measurements, use a timer for executing a specific and recreatable test which multiple actions.
+
+The tests:
+
+    1. First opening the game followed by a "menu test" were a specific set of "menu actions" are executed.
+
+    2. Second opening worlds from the menu.
+
+    3. A expected low and high throughput of data actions in a world.
+
+    (4.) Being in a world with a high amount of players vs a low amount of players.
+
+3.
+
+
+
+Background ip-addresses LTH
+ip.addr==224.0.0.251
+ip.addr==130.235.9.9
+ip.addr==23.214.96.70
+ip.addr==17.253.107.203
+ip.addr==17.253.107.201
+ip.addr==17.57.146.137w
+ip.addr==10.8.90.238
+ip.addr==2.23.173.88
+ipv6.addr==ff02::fb
+ipv6.addr==fe80::1c25:88c9:e3c6:9ed9
+
+!ip.addr==224.0.0.251 && !ip.addr==130.235.9.9 && !ip.addr==23.214.96.70 && !ip.addr==17.253.107.203 && !ip.addr==17.253.107.201 && !ip.addr==17.57.146.137 && !ip.addr==2.23.173.88 && !ipv6.addr==ff02::fb && !ipv6.addr==fe80::1c25:88c9:e3c6:9ed9
+
+
+Background ip-addresses at home
+!ip.dst == 224.0.0.0/4 && !ipv6.dst == ff00::/8
+!(ip.addr == 224.0.0.251 || ip.addr == 239.255.255.250 || ip.addr == 255.255.255.255 || ipv6.addr == ff02::fb || ipv6.addr == ff02::1:2 || ip.addr == 192.168.68.1 || ip.addr == 192.168.71.255)
+
+
+Launch_Menu
+Open Jaxex Launcher (15)
+Open RunLite (15)
+Switch world (15)
+Top right menu 1 (15)
+(15)
+Top right menu 2 (15)
+
+Open_World
+301 USA (15)
+Play Now (15)
+Click Here to Play (15)
+
+Playthrough
+Walk (15)
+Talk (30)
+(15)
+Walk (15)
+Chop Tree Walk (30)
+
+
+
+
+------------------------------------------------------------------------------------------------------------
+
+
+
+Ip - 10.8.6.128
+
+Launc_LTH:
+At 0 - jagex Launch
+At 15 - Play RunLite
+At 30 - Play Now
+At 45 - Swithc Worlds
+At around 55 - stop
+
+OpenWorld_LTH (OBS before quit jagex launcher before at 0 switch wordls), (at third around 16 click world)
+At 0 - wait
+At 15 - Click world
+At 30 - Play Now
+At 45 - Click here to play 
+At 60 - Stop
+
+NormalGamePlay_LTH_1: (close jagex launcher before at 0 click here play)
+At 0 - wait
+At 15 - Walk
+At 30 - attack man
+At 60 - talk npc
+at 1.15 - stop
+
+BankGamePlay (close jagex launcher before at 0 click here play)
+At 0 - wait
+At 15 - Bank exchange
+At 30 - Enable (paper icon)
+At 45 - Take all tree
+At 60 - Deposit back all tree
+at 1.15 - stop
